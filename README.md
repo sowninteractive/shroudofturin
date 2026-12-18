@@ -35,19 +35,10 @@ pnpm preview    # Preview the production build locally
 
 All evidence entries live in `src/data/evidence.ts`. Each entry can include a `sourceUrl` (the main source link), optional `relatedLinks`, and an optional `contestedNote` that appears as a "Scholarly context" box on the card. The category counts and the entry numbers on the page update automatically.
 
-## Publishing to GitHub Pages (simple steps)
-
-Your site address will be: **https://sowninteractive.github.io/ShroudofTurin/**
-
-1. **Create the repository.** On GitHub (signed in as `SownInteractive`), click **New repository**. Name it exactly `ShroudofTurin`, keep it **Public**, and do not add a README. Click **Create repository**.
-2. **Upload the files.** Unzip this project. The easiest way is [GitHub Desktop](https://desktop.github.com/): choose *Add local repository* (or *Create new repository*) pointing at the unzipped folder, then **Commit to main** and **Publish repository**. This includes the hidden `.github` folder that does the deploying. If you use the website's *Upload files* button instead, make sure the `.github/workflows/deploy.yml` file ends up in the repo.
-3. **Turn on Pages.** In the repo, go to **Settings → Pages**, and under **Build and deployment**, set **Source** to **GitHub Actions**.
-4. **Wait about two minutes.** Open the **Actions** tab and watch the *Deploy to GitHub Pages* run turn green. Your site is then live at the address above. If step 3 was done after the first run, click the run and choose **Re-run all jobs**.
-
-After that, every time you push changes to `main`, the site updates itself.
 
 To preview locally first: `pnpm install` then `pnpm dev`.
 
 ## License
 
+Content CC BY 4.0. Code MIT.
 This project is dedicated to defending the authentic historical, forensic, and physical evidence documenting the Passion, Death, and bodily Resurrection of Jesus Christ.
