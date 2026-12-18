@@ -2,6 +2,8 @@
 
 A compendium of 33 lines of evidence drawn from published scientific studies and historical sources, spanning optics, forensic pathology, laser physics, genomics, archaeology, and historical custody.
 
+**[Visit the compendium →](https://sowninteractive.github.io/shroudofturin/)**
+
 ## Features
 
 - **33 Evidence Points** organized into 6 thematic categories
